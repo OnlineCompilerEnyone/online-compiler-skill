@@ -1,0 +1,7 @@
+github_action_token.env
+.env
+.env.*
+__pycache__/
+*.py[cod]
+dist/
+artifact-password.txt

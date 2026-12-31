@@ -1,0 +1,3 @@
+interface:
+  display_name: "Online Compiler 在线编译"
+  short_description: "通过 GitHub Actions 编译 Arduino、ESP-IDF、CMake 和 Rust 工程并下载产物"
